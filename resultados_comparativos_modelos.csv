@@ -1,0 +1,4 @@
+Modelo,ROC_AUC,F1_Macro,Accuracy,Precision,Recall,CV5_ROC_AUC,Tiempo_Entrenamiento_s,Tiempo_Inferencia_ms,Mejores_Hiperparametros
+Random Forest,0.9232,0.8278,0.8315,0.8257,0.8824,0.8807,47.1146,7.1731,"{'max_depth': 8, 'min_samples_split': 10, 'n_estimators': 100}"
+Logistic Regression (L2),0.9211,0.8331,0.8370,0.8273,0.8922,0.8877,0.2174,0.1246,{'C': 1}
+Gradient Boosting,0.9210,0.8284,0.8315,0.8318,0.8725,0.8759,16.6187,0.4112,"{'max_depth': 2, 'min_samples_split': 5, 'n_estimators': 100}"
