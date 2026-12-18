@@ -50,7 +50,7 @@ La tabla completa exportada con tiempos de entrenamiento e inferencia se encuent
 
 ## 5. Enlace al Video de Presentación (Máximo 8 minutos)
 
-- **Video explicativo (YouTube no listado / Google Drive / OneDrive):** `[REEMPLAZAR_AQUI_CON_ENLACE_AL_VIDEO]`
+- **Video explicativo (YouTube no listado / Google Drive / OneDrive):** `https://drive.google.com/file/d/1PigDodVkMfHBYXNpuComj2FoChGdinQV/view?usp=sharing`
 
 ---
 
